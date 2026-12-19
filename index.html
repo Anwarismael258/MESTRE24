@@ -19,10 +19,44 @@
     <meta name="twitter:image" content="https://www.m24solutions.online/assets/logo-mestre24.png" />
     <title>Mestre24 — Encontre quem sabe fazer</title>
     <link rel="icon" href="assets/logo-mestre24.png" />
+    <script>document.documentElement.classList.add('js')</script>
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="hero-animations.css" />
+    <link rel="stylesheet" href="motion.css" />
   </head>
   <body>
+    <!-- Ilustrações reutilizáveis (profissional e ícones de serviços) -->
+    <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+      <defs>
+        <radialGradient id="bulbGlow"><stop offset="0" stop-color="#ffd166" stop-opacity=".6"/><stop offset="1" stop-color="#ffd166" stop-opacity="0"/></radialGradient>
+        <g id="person-base">
+          <ellipse class="pf-shadow" cx="0" cy="2" rx="36" ry="6"/>
+          <rect class="pf-pants" x="-17" y="-62" width="14" height="58" rx="6"/>
+          <rect class="pf-pants" x="3" y="-62" width="14" height="58" rx="6"/>
+          <rect class="pf-shoe" x="-21" y="-8" width="19" height="9" rx="4.5"/>
+          <rect class="pf-shoe" x="2" y="-8" width="19" height="9" rx="4.5"/>
+          <path class="pf-sleeve" d="M-21 -106Q-34 -92-30 -74"/>
+          <circle class="pf-skin" cx="-30" cy="-72" r="5.5"/>
+          <rect class="pf-shirt" x="-25" y="-120" width="50" height="64" rx="17"/>
+          <rect class="pf-band" x="-25" y="-78" width="50" height="7"/>
+          <circle class="pf-skin" cx="0" cy="-137" r="15"/>
+          <circle class="pf-eye" cx="-5" cy="-136" r="1.8"/>
+          <circle class="pf-eye" cx="5" cy="-136" r="1.8"/>
+          <path class="pf-smile" d="M-5 -130q5 4.5 10 0"/>
+          <path class="pf-hat" d="M-17 -141a17 17 0 0 1 34 0z"/>
+          <rect class="pf-hat" x="-21" y="-143" width="42" height="5" rx="2.5"/>
+        </g>
+        <symbol id="ic-drop" viewBox="0 0 48 48"><path d="M24 6c7 9 12 15 12 22a12 12 0 0 1-24 0c0-7 5-13 12-22z"/><path d="M18 30a6 6 0 0 0 6 6"/></symbol>
+        <symbol id="ic-bolt" viewBox="0 0 48 48"><path d="M28 5 11 27h12l-3 16 18-24H26z"/></symbol>
+        <symbol id="ic-roller" viewBox="0 0 48 48"><rect x="7" y="8" width="28" height="11" rx="3.5"/><path d="M35 13.500h6V25H23v5"/><rect x="19" y="30" width="8" height="12" rx="2.500"/></symbol>
+        <symbol id="ic-brick" viewBox="0 0 48 48"><rect x="6" y="10" width="36" height="28" rx="3.500"/><path d="M6 19.500h36M6 28.500h36M21 10v9.500M33 19.500v9M17 28.500V38"/></symbol>
+        <symbol id="ic-square" viewBox="0 0 48 48"><path d="M10 6v32h32v-9H19V6z"/><path d="M10 15h5M10 24h5M28 38v-5M37 38v-5"/></symbol>
+        <symbol id="ic-gear" viewBox="0 0 48 48"><circle cx="24" cy="24" r="6"/><circle cx="24" cy="24" r="13"/><path d="M24 5v6M24 37v6M5 24h6M37 24h6M10.600 10.600l4.200 4.200M33.200 33.200l4.200 4.200M37.400 10.600l-4.200 4.200M14.800 33.200l-4.200 4.200"/></symbol>
+        <symbol id="ic-snow" viewBox="0 0 48 48"><path d="M24 5v38M7.500 14.500l33 19M7.500 33.500l33-19M18 8l6 5 6-5M18 40l6-5 6 5"/></symbol>
+        <symbol id="ic-spark" viewBox="0 0 48 48"><path d="M24 6l4.500 13.500L42 24l-13.500 4.500L24 42l-4.500-13.500L6 24l13.500-4.500z"/></symbol>
+      </defs>
+    </svg>
+
     <header class="site-header">
       <a class="brand" href="index.html" aria-label="Mestre24 início"><img src="assets/logo-mestre24.png" alt="Mestre24" /></a>
       <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
@@ -35,22 +69,178 @@
     <main>
       <section class="hero section-shell hero-animated">
         <div class="hero-copy hero-content"><span class="eyebrow eyebrow-anim hero-reveal">MOÇAMBIQUE · SERVIÇOS LOCAIS</span><h1 class="hero-title hero-reveal">Encontre <span class="hl">quem sabe fazer.</span></h1><svg class="brush" viewBox="0 0 400 20" aria-hidden="true"><defs><linearGradient id="brushGrad" x1="0" x2="1"><stop offset="0" stop-color="#ffb703"/><stop offset="1" stop-color="#ff7a18"/></linearGradient></defs><path d="M5 12 C80 2, 160 18, 240 8 S360 14, 395 6"/></svg><p class="hero-lead hero-reveal">O Mestre24 liga-o a profissionais verificados perto de si — com confiança, rapidez e segurança.</p><div class="hero-actions hero-reveal"><a class="button button-gold" href="app2/?mode=client-signup">Procurar profissional agora <span>→</span></a><a class="button button-outline" href="app2/?mode=professional-signup">Sou profissional — registar-me</a></div><div class="hero-proof hero-reveal"><span>✓ Profissionais verificados</span><span>✓ Serviços perto de si</span><span>✓ Experiência simples e transparente</span></div></div>
-        <div class="hero-card hero-content"><div class="hero-grid-lines" aria-hidden="true"></div><div class="orb"></div><div class="hero-pulse"></div><div class="mini-card top"><span class="status-dot"></span><strong>Profissional encontrado</strong><small>Disponível hoje · Maputo</small></div><div class="worker-mark">M<span>24</span></div><div class="mini-card bottom"><strong>Pedido seguro</strong><small>Receba propostas e escolha com confiança.</small></div></div>
+
+        <div class="hero-card hero-content">
+          <div class="hero-grid-lines" aria-hidden="true"></div><div class="orb"></div><div class="hero-pulse"></div>
+          <div class="mini-card top"><span class="status-dot"></span><strong data-stage-title>Canalizador encontrado</strong><small data-stage-sub>Disponível hoje · Maputo</small></div>
+
+          <div class="stage">
+            <!-- 1 · Canalizador -->
+            <div class="stage-slide active" data-title="Canalizador encontrado" data-sub="Disponível hoje · Maputo">
+              <svg viewBox="0 0 420 240" role="img" aria-label="Canalizador a apertar um tubo com uma chave">
+                <path d="M16 225H404" stroke="#fff" stroke-opacity=".16" stroke-width="2" stroke-linecap="round"/>
+                <rect x="205" y="22" width="195" height="203" rx="14" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".14"/>
+                <path d="M240 22V112q0 14 14 14H400" fill="none" stroke="#8fa6c9" stroke-width="12"/>
+                <rect x="231" y="73" width="18" height="16" rx="3" fill="#ffbf17"/>
+                <path class="m-drip" d="M240 91q-4.500 7 0 10.500q4.500-3.500 0-10.500z" fill="#4cc3ff"/>
+                <path class="m-drip d2" d="M240 91q-4.500 7 0 10.500q4.500-3.500 0-10.500z" fill="#4cc3ff"/>
+                <path class="m-drip d3" d="M240 91q-4.500 7 0 10.500q4.500-3.500 0-10.500z" fill="#4cc3ff"/>
+                <path d="M221 196h38l-5 29h-28z" fill="#5f7090"/><rect x="218" y="192" width="44" height="6" rx="3" fill="#7d8fb0"/>
+                <g style="--shirt:#2f80ed;--skin:#7b4a2d;--hat:#ffbf17;--pants:#1b2a4a" transform="translate(105 225) scale(1.15)">
+                  <use href="#person-base"/>
+                  <g transform="translate(24 -108)"><g class="arm arm-a">
+                    <path class="pf-sleeve" d="M0 0L58.700 2.800"/><circle class="pf-skin" cx="58.700" cy="2.800" r="5.500"/>
+                    <g transform="translate(58.700 2.800) rotate(60)"><g class="twist">
+                      <rect x="-3" y="-42" width="6" height="42" rx="3" fill="#cfd8e6"/>
+                      <polygon points="-8,-40 -4,-47 4,-47 8,-40 4,-33 -4,-33" fill="#cfd8e6" stroke="#9fb0cc" stroke-width="1.500"/>
+                    </g></g>
+                  </g></g>
+                </g>
+              </svg>
+            </div>
+
+            <!-- 2 · Eletricista -->
+            <div class="stage-slide" aria-hidden="true" data-title="Eletricista encontrado" data-sub="Disponível hoje · Maputo">
+              <svg viewBox="0 0 420 240" role="img" aria-label="Eletricista a ligar um quadro eléctrico">
+                <path d="M16 225H404" stroke="#fff" stroke-opacity=".16" stroke-width="2" stroke-linecap="round"/>
+                <rect x="205" y="22" width="195" height="203" rx="14" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".14"/>
+                <path class="m-flow" d="M298 118C324 118 326 98 346 84" fill="none" stroke="#ffd166" stroke-width="3" stroke-dasharray="5 6" stroke-linecap="round"/>
+                <path d="M346 22V56" stroke="#8fa6c9" stroke-width="3" stroke-linecap="round"/>
+                <circle class="m-glow" cx="346" cy="80" r="42" fill="url(#bulbGlow)"/>
+                <rect x="340" y="54" width="12" height="10" rx="2" fill="#9aa7c2"/>
+                <circle cx="346" cy="78" r="14" fill="#fff3b0"/>
+                <rect x="226" y="82" width="72" height="72" rx="8" fill="#c9d6ec"/><rect x="233" y="89" width="58" height="58" rx="5" fill="#8fa3c4"/>
+                <rect x="239" y="98" width="10" height="26" rx="3" fill="#eef3fb"/><rect x="254" y="98" width="10" height="26" rx="3" fill="#eef3fb"/><rect x="269" y="98" width="10" height="26" rx="3" fill="#eef3fb"/>
+                <rect class="m-tog t1" x="241" y="101" width="6" height="9" rx="2" fill="#ffbf17"/><rect class="m-tog t2" x="256" y="101" width="6" height="9" rx="2" fill="#ffbf17"/><rect class="m-tog t3" x="271" y="101" width="6" height="9" rx="2" fill="#ffbf17"/>
+                <circle class="m-led" cx="284" cy="136" r="3.200" fill="#4ee08a"/>
+                <path class="m-spark" d="M232 128l-7 9 8 1-7 11" stroke="#ffd166" stroke-width="2.400" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                <g style="--shirt:#ef5b3f;--skin:#96603b;--hat:#f5f7fb;--pants:#1b2a4a" transform="translate(105 225) scale(1.15)">
+                  <use href="#person-base"/>
+                  <g transform="translate(24 -108)"><g class="arm arm-b">
+                    <path class="pf-sleeve" d="M0 0L56 10"/><circle class="pf-skin" cx="56" cy="10" r="5.500"/>
+                    <g transform="translate(56 10) rotate(75)">
+                      <rect x="-4" y="-15" width="8" height="15" rx="3.500" fill="#ffbf17"/>
+                      <rect x="-1.400" y="-36" width="2.800" height="22" fill="#cfd8e6"/><rect x="-2" y="-40" width="4" height="5" rx="1" fill="#9fb0cc"/>
+                    </g>
+                  </g></g>
+                </g>
+              </svg>
+            </div>
+
+            <!-- 3 · Pintora -->
+            <div class="stage-slide" aria-hidden="true" data-title="Pintora encontrada" data-sub="Disponível hoje · Maputo">
+              <svg viewBox="0 0 420 240" role="img" aria-label="Pintora a pintar uma parede com um rolo">
+                <path d="M16 225H404" stroke="#fff" stroke-opacity=".16" stroke-width="2" stroke-linecap="round"/>
+                <rect x="166" y="22" width="169" height="203" rx="14" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".14"/>
+                <rect class="m-paint" x="172" y="58" width="42" height="72" rx="4" fill="#ff8d18" opacity=".92"/>
+                <rect class="m-sw" x="236" y="46" width="18" height="18" rx="5" fill="#ff8d18"/><rect class="m-sw s2" x="260" y="46" width="18" height="18" rx="5" fill="#ffbf17"/><rect class="m-sw s3" x="284" y="46" width="18" height="18" rx="5" fill="#fff"/>
+                <path d="M258 198h38l-3 27h-32z" fill="#e8eef9"/><rect x="255" y="194" width="44" height="7" rx="3.500" fill="#cfd8e6"/><ellipse cx="277" cy="197" rx="19" ry="3.500" fill="#ff8d18"/><path d="M263 201v11" stroke="#ff8d18" stroke-width="3" stroke-linecap="round"/>
+                <path d="M352 66V225M396 66V225" stroke="#ffbf17" stroke-width="5" stroke-linecap="round"/>
+                <path d="M352 92H396M352 122H396M352 152H396M352 182H396M352 212H396" stroke="#ffbf17" stroke-width="4" stroke-linecap="round" opacity=".75"/>
+                <g style="--shirt:#8e44ad;--skin:#b47a50;--hat:#ff8d18;--pants:#1b2a4a" transform="translate(105 225) scale(1.15)">
+                  <use href="#person-base"/>
+                  <g transform="translate(24 -108)"><g class="arm arm-c">
+                    <path class="pf-sleeve" d="M0 0L57 0"/>
+                    <g transform="translate(57 0)"><rect x="-15" y="-5.500" width="30" height="11" rx="5.500" fill="#ff8d18"/><rect x="-15" y="-5.500" width="30" height="4" rx="2" fill="#fff" opacity=".28"/></g>
+                    <circle class="pf-skin" cx="57" cy="0" r="5.500"/>
+                  </g></g>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <div class="stage-dots" role="tablist" aria-label="Profissionais">
+            <button type="button" class="on" role="tab" aria-selected="true" aria-label="Canalizador"></button>
+            <button type="button" role="tab" aria-selected="false" aria-label="Eletricista"></button>
+            <button type="button" role="tab" aria-selected="false" aria-label="Pintora"></button>
+          </div>
+          <div class="mini-card bottom"><strong>Pedido seguro</strong><small>Receba propostas e escolha com confiança.</small></div>
+        </div>
       </section>
 
       <section class="vinheta-section"><div class="section-shell vinheta-grid"><div class="vinheta-copy"><span class="eyebrow">CONHEÇA O MESTRE24</span><h2>O profissional certo, mais perto de si.</h2><p>Veja como o Mestre24 ajuda clientes e profissionais a encontrarem oportunidades com mais confiança, clareza e rapidez.</p><a class="text-link" href="#app">Começar agora</a></div><div class="vinheta-frame"><video controls preload="metadata" playsinline poster="assets/logo-mestre24.png" aria-label="Vídeo de apresentação do Mestre24"><source src="assets/mestre24-vinheta-premium.mp4" type="video/mp4" /><p>Não foi possível reproduzir o vídeo neste navegador. <a href="assets/mestre24-vinheta-premium.mp4">Abrir o vídeo directamente</a>.</p></video></div></div></section>
 
-      <section id="como-funciona" class="light-section"><div class="section-shell"><div class="section-heading"><span class="eyebrow">COMO FUNCIONA</span><h2>Do que precisa ao trabalho concluído.</h2><p>Uma forma mais clara de encontrar ajuda para a sua casa, negócio ou projeto.</p></div><div class="steps"><article><b>01</b><h3>Descreva o que precisa</h3><p>Indique o serviço e a sua localização em poucos segundos.</p></article><article><b>02</b><h3>Receba propostas</h3><p>Profissionais da sua zona analisam o pedido e enviam propostas.</p></article><article><b>03</b><h3>Escolha com confiança</h3><p>Compare perfis, avaliações e portfólios antes de confirmar.</p></article></div><a class="button button-gold section-cta" href="app2/?mode=client-signup">Começar o meu pedido <span>→</span></a></div></section>
+      <section id="como-funciona" class="light-section"><div class="section-shell"><div class="section-heading"><span class="eyebrow">COMO FUNCIONA</span><h2>Do que precisa ao trabalho concluído.</h2><p>Uma forma mais clara de encontrar ajuda para a sua casa, negócio ou projeto.</p></div>
+        <div class="steps">
+          <article>
+            <svg class="step-ill" viewBox="0 0 240 124" aria-hidden="true">
+              <circle cx="120" cy="64" r="52" fill="#ffbf17" opacity=".16"/>
+              <rect x="84" y="8" width="72" height="108" rx="13" fill="#0d2e61"/><rect x="89" y="15" width="62" height="94" rx="9" fill="#fff"/>
+              <rect x="95" y="22" width="50" height="15" rx="7.500" fill="#eef3fa"/><circle cx="103" cy="29.500" r="3.400" fill="none" stroke="#7d8fb0" stroke-width="1.600"/>
+              <rect class="typing" x="110" y="27.500" width="26" height="4" rx="2" fill="#9db0cf"/><rect class="caret" x="138" y="25.500" width="1.800" height="8" rx=".9" fill="#071a3a"/>
+              <rect x="95" y="44" width="50" height="9" rx="4.500" fill="#fff4d1"/><rect x="95" y="57" width="34" height="9" rx="4.500" fill="#eef3fa"/>
+              <rect x="95" y="71" width="50" height="33" rx="7" fill="#e4eefb"/>
+              <path d="M100 98c8-4 10-14 20-12s12 10 20 6" fill="none" stroke="#7d8fb0" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round"/>
+              <g class="pin-drop"><path d="M120 74c-5 0-8.500 3.600-8.500 8 0 6 8.500 14 8.500 14s8.500-8 8.500-14c0-4.400-3.500-8-8.500-8z" fill="#ffbf17"/><circle cx="120" cy="82" r="3" fill="#071a3a"/></g>
+              <g class="chip-float c1"><circle cx="44" cy="44" r="19" fill="#fff" stroke="#e4eaf3"/><svg x="32" y="32" width="24" height="24" viewBox="0 0 48 48" class="ic-mini"><use href="#ic-drop"/></svg></g>
+              <g class="chip-float c2"><circle cx="198" cy="82" r="19" fill="#fff" stroke="#e4eaf3"/><svg x="186" y="70" width="24" height="24" viewBox="0 0 48 48" class="ic-mini"><use href="#ic-bolt"/></svg></g>
+            </svg>
+            <b>01</b><h3>Descreva o que precisa</h3><p>Indique o serviço e a sua localização em poucos segundos.</p>
+          </article>
+          <article>
+            <svg class="step-ill" viewBox="0 0 240 124" aria-hidden="true">
+              <circle cx="120" cy="64" r="52" fill="#ffbf17" opacity=".16"/>
+              <g class="prop p1"><rect x="38" y="8" width="164" height="32" rx="11" fill="#fff" stroke="#e4eaf3"/><circle cx="58" cy="24" r="10" fill="#ffd47a"/><circle cx="58" cy="21" r="3.600" fill="#7b4a2d"/><path d="M51.500 29a6.500 5 0 0 1 13 0z" fill="#2f80ed"/><rect x="76" y="17" width="50" height="5" rx="2.500" fill="#d5deec"/><rect x="76" y="26" width="34" height="4" rx="2" fill="#e9eff8"/><rect x="150" y="15" width="42" height="18" rx="9" fill="#ffbf17"/><rect x="159" y="22" width="24" height="4" rx="2" fill="#071a3a" opacity=".75"/></g>
+              <g class="prop p2"><rect x="38" y="46" width="164" height="32" rx="11" fill="#fff" stroke="#e4eaf3"/><circle cx="58" cy="62" r="10" fill="#cfe3ff"/><circle cx="58" cy="59" r="3.600" fill="#96603b"/><path d="M51.500 67a6.500 5 0 0 1 13 0z" fill="#ef5b3f"/><rect x="76" y="55" width="44" height="5" rx="2.500" fill="#d5deec"/><rect x="76" y="64" width="30" height="4" rx="2" fill="#e9eff8"/><rect x="150" y="53" width="42" height="18" rx="9" fill="#ffbf17"/><rect x="159" y="60" width="24" height="4" rx="2" fill="#071a3a" opacity=".75"/></g>
+              <g class="prop p3"><rect x="38" y="84" width="164" height="32" rx="11" fill="#fff" stroke="#e4eaf3"/><circle cx="58" cy="100" r="10" fill="#ffd0c2"/><circle cx="58" cy="97" r="3.600" fill="#b47a50"/><path d="M51.500 105a6.500 5 0 0 1 13 0z" fill="#8e44ad"/><rect x="76" y="93" width="54" height="5" rx="2.500" fill="#d5deec"/><rect x="76" y="102" width="28" height="4" rx="2" fill="#e9eff8"/><rect x="150" y="91" width="42" height="18" rx="9" fill="#ffbf17"/><rect x="159" y="98" width="24" height="4" rx="2" fill="#071a3a" opacity=".75"/></g>
+            </svg>
+            <b>02</b><h3>Receba propostas</h3><p>Profissionais da sua zona analisam o pedido e enviam propostas.</p>
+          </article>
+          <article>
+            <svg class="step-ill" viewBox="0 0 240 124" aria-hidden="true">
+              <circle cx="120" cy="64" r="52" fill="#ffbf17" opacity=".16"/>
+              <g class="profile">
+                <rect x="52" y="8" width="136" height="108" rx="16" fill="#fff" stroke="#e4eaf3"/>
+                <circle cx="92" cy="40" r="19" fill="#ffd47a"/><circle cx="92" cy="35" r="7.500" fill="#7b4a2d"/><path d="M78 54a14 11 0 0 1 28 0z" fill="#2f80ed"/>
+                <rect x="120" y="28" width="52" height="6" rx="3" fill="#d5deec"/><rect x="120" y="39" width="36" height="5" rx="2.500" fill="#e9eff8"/>
+                <g transform="translate(125 62)" class="s1"><polygon class="st" fill="#ffbf17" points="0,-6.500 1.900,-2.300 6.400,-1.900 3,1.100 4,5.600 0,3.200 -4,5.600 -3,1.100 -6.400,-1.900 -1.900,-2.300"/></g>
+                <g transform="translate(138 62)" class="s2"><polygon class="st" fill="#ffbf17" points="0,-6.500 1.900,-2.300 6.400,-1.900 3,1.100 4,5.600 0,3.200 -4,5.600 -3,1.100 -6.400,-1.900 -1.900,-2.300"/></g>
+                <g transform="translate(151 62)" class="s3"><polygon class="st" fill="#ffbf17" points="0,-6.500 1.900,-2.300 6.400,-1.900 3,1.100 4,5.600 0,3.200 -4,5.600 -3,1.100 -6.400,-1.900 -1.900,-2.300"/></g>
+                <g transform="translate(164 62)" class="s4"><polygon class="st" fill="#ffbf17" points="0,-6.500 1.900,-2.300 6.400,-1.900 3,1.100 4,5.600 0,3.200 -4,5.600 -3,1.100 -6.400,-1.900 -1.900,-2.300"/></g>
+                <g transform="translate(177 62)" class="s5"><polygon class="st" fill="#ffbf17" points="0,-6.500 1.900,-2.300 6.400,-1.900 3,1.100 4,5.600 0,3.200 -4,5.600 -3,1.100 -6.400,-1.900 -1.900,-2.300"/></g>
+                <rect x="66" y="80" width="34" height="26" rx="7" fill="#fff4d1"/><rect x="103" y="80" width="34" height="26" rx="7" fill="#e4eefb"/><rect x="140" y="80" width="34" height="26" rx="7" fill="#ffe3d4"/>
+              </g>
+              <g class="badge"><circle cx="182" cy="20" r="14" fill="#ffbf17"/><path class="tick" pathLength="1" d="M175 20l5 5 9-10" fill="none" stroke="#071a3a" stroke-width="3.200" stroke-linecap="round" stroke-linejoin="round"/></g>
+            </svg>
+            <b>03</b><h3>Escolha com confiança</h3><p>Compare perfis, avaliações e portfólios antes de confirmar.</p>
+          </article>
+        </div>
+        <a class="button button-gold section-cta" href="app2/?mode=client-signup">Começar o meu pedido <span>→</span></a></div></section>
 
-      <section id="categorias" class="categories"><div class="section-shell"><div class="section-heading"><span class="eyebrow">TUDO NUM SÓ LUGAR</span><h2>Serviços para o dia a dia.</h2><p>Encontre ajuda para reparações, instalações, manutenção e outros trabalhos em Moçambique.</p></div></div><div class="service-marquee" aria-label="Categorias de serviços"><div class="service-track"><div class="service-set"><span class="service-chip">🔧 <b>Canalização</b></span><span class="service-chip">⚡ <b>Electricidade</b></span><span class="service-chip">🎨 <b>Pintura</b></span><span class="service-chip">🧱 <b>Pedreiro</b></span><span class="service-chip">🪚 <b>Carpintaria</b></span><span class="service-chip">🚗 <b>Mecânica</b></span><span class="service-chip">❄️ <b>Climatização</b></span><span class="service-chip">✦ <b>E muito mais</b></span></div><div class="service-set" aria-hidden="true"><span class="service-chip">🔧 <b>Canalização</b></span><span class="service-chip">⚡ <b>Electricidade</b></span><span class="service-chip">🎨 <b>Pintura</b></span><span class="service-chip">🧱 <b>Pedreiro</b></span><span class="service-chip">🪚 <b>Carpintaria</b></span><span class="service-chip">🚗 <b>Mecânica</b></span><span class="service-chip">❄️ <b>Climatização</b></span><span class="service-chip">✦ <b>E muito mais</b></span></div></div></div></section>
+      <section id="categorias" class="categories"><div class="section-shell"><div class="section-heading"><span class="eyebrow">TUDO NUM SÓ LUGAR</span><h2>Serviços para o dia a dia.</h2><p>Encontre ajuda para reparações, instalações, manutenção e outros trabalhos em Moçambique.</p></div></div><div class="service-marquee" aria-label="Categorias de serviços"><div class="service-track"><div class="service-set"><span class="service-chip"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-drop"/></svg><b>Canalização</b></span><span class="service-chip"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-bolt"/></svg><b>Electricidade</b></span><span class="service-chip"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-roller"/></svg><b>Pintura</b></span><span class="service-chip"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-brick"/></svg><b>Pedreiro</b></span><span class="service-chip"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-square"/></svg><b>Carpintaria</b></span><span class="service-chip"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-gear"/></svg><b>Mecânica</b></span><span class="service-chip"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-snow"/></svg><b>Climatização</b></span><span class="service-chip"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-spark"/></svg><b>E muito mais</b></span></div><div class="service-set" aria-hidden="true"><span class="service-chip"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-drop"/></svg><b>Canalização</b></span><span class="service-chip"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-bolt"/></svg><b>Electricidade</b></span><span class="service-chip"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-roller"/></svg><b>Pintura</b></span><span class="service-chip"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-brick"/></svg><b>Pedreiro</b></span><span class="service-chip"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-square"/></svg><b>Carpintaria</b></span><span class="service-chip"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-gear"/></svg><b>Mecânica</b></span><span class="service-chip"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-snow"/></svg><b>Climatização</b></span><span class="service-chip"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-spark"/></svg><b>E muito mais</b></span></div></div></div></section>
 
-      <section class="audience-section"><div class="section-shell"><div class="section-heading"><span class="eyebrow">ANTES DE COMEÇAR</span><h2>O Mestre24 foi feito para os dois lados.</h2><p>Conheça o caminho de cada pessoa antes de criar a sua conta.</p></div><div class="audience-grid"><article class="audience-card"><div class="audience-icon">⌕</div><div><h3>Para clientes</h3><p>Procure por categoria e localização, veja avaliações e portfólio, envie o pedido e acompanhe tudo até à conclusão.</p><ol><li>Abra a app ou a versão Web.</li><li>Crie a sua conta de cliente.</li><li>Descreva o serviço e receba propostas.</li></ol><a class="card-link" href="app2/?mode=client-signup">Procurar profissional <span>→</span></a></div></article><article class="audience-card professional"><div class="audience-icon">✦</div><div><h3>Para profissionais</h3><p>Mostre o seu trabalho, receba pedidos na sua zona e envie propostas a quem precisa da sua experiência.</p><ol><li>Crie a conta profissional.</li><li>Envie os documentos para análise antes de o perfil ficar visível.</li><li>Complete o perfil e publique o portfólio.</li></ol><a class="card-link" href="app2/?mode=professional-signup">Quero ser profissional <span>→</span></a></div></article></div></div></section>
+      <section class="audience-section"><div class="section-shell"><div class="section-heading"><span class="eyebrow">ANTES DE COMEÇAR</span><h2>O Mestre24 foi feito para os dois lados.</h2><p>Conheça o caminho de cada pessoa antes de criar a sua conta.</p></div><div class="audience-grid">
+        <article class="audience-card"><div class="audience-icon" aria-hidden="true"><svg viewBox="0 0 72 72"><rect width="72" height="72" rx="21" fill="#ffbf17"/><ellipse class="pin-ring" cx="36" cy="60" rx="11" ry="3.500" fill="none" stroke="#071a3a" stroke-opacity=".4" stroke-width="2"/><g class="pin-bob"><path d="M36 11c-9.400 0-17 7.400-17 16.600C19 40 36 58 36 58s17-18 17-30.400C53 18.400 45.400 11 36 11z" fill="#071a3a"/><circle cx="36" cy="28" r="7" fill="#ffbf17"/></g></svg></div><div><h3>Para clientes</h3><p>Procure por categoria e localização, veja avaliações e portfólio, envie o pedido e acompanhe tudo até à conclusão.</p><ol><li>Abra a app ou a versão Web.</li><li>Crie a sua conta de cliente.</li><li>Descreva o serviço e receba propostas.</li></ol><a class="card-link" href="app2/?mode=client-signup">Procurar profissional <span>→</span></a></div></article>
+        <article class="audience-card professional"><div class="audience-icon" aria-hidden="true"><svg viewBox="0 0 72 72"><rect width="72" height="72" rx="21" fill="#071a3a"/><g class="box-bob"><path d="M27 29v-4a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v4" fill="none" stroke="#ffbf17" stroke-width="4" stroke-linecap="round"/><rect x="15" y="29" width="42" height="26" rx="6" fill="#ffbf17"/><rect x="15" y="39" width="42" height="4" fill="#071a3a" opacity=".22"/><rect x="31" y="37" width="10" height="9" rx="2.500" fill="#071a3a"/></g><g class="twinkle"><path d="M56 11l1.800 5.200L63 18l-5.200 1.800L56 25l-1.800-5.200L49 18l5.200-1.800z" fill="#fff"/></g></svg></div><div><h3>Para profissionais</h3><p>Mostre o seu trabalho, receba pedidos na sua zona e envie propostas a quem precisa da sua experiência.</p><ol><li>Crie a conta profissional.</li><li>Envie os documentos para análise antes de o perfil ficar visível.</li><li>Complete o perfil e publique o portfólio.</li></ol><a class="card-link" href="app2/?mode=professional-signup">Quero ser profissional <span>→</span></a></div></article>
+      </div></div></section>
 
-      <section id="app" class="app-section"><div class="section-shell app-grid"><div><span class="eyebrow">APLICAÇÃO MESTRE24</span><h2>Entre no Mestre24 pelo telemóvel ou pela Web.</h2><p>Descarregue a aplicação Android oficial ou use directamente no navegador. Procure profissionais, peça serviços e acompanhe tudo no mesmo sítio.</p><div class="store-buttons"><a class="button button-gold download-button" href="app-release.apk"><span aria-hidden="true">▣</span> Descarregar APK Android</a><a class="button button-outline" href="app2/?mode=login">Abrir versão Web</a></div><small class="download-note">APK oficial e seguro · Serviços verificados em Moçambique.</small></div><div class="phone"><div class="phone-top"></div><img src="assets/logo-mestre24.png" alt="Aplicação Mestre24" /><strong>Olá, encontre ajuda perto de si.</strong><span>Serviços verificados · Moçambique</span><div class="phone-search">⌕ &nbsp; Que serviço precisa?</div><div class="phone-row"><i>Todos</i><i>Electricistas</i><i>Canalizadores</i></div></div></div></section>
+      <section id="app" class="app-section"><div class="section-shell app-grid"><div><span class="eyebrow">APLICAÇÃO MESTRE24</span><h2>Entre no Mestre24 pelo telemóvel ou pela Web.</h2><p>Descarregue a aplicação Android oficial ou use directamente no navegador. Procure profissionais, peça serviços e acompanhe tudo no mesmo sítio.</p><div class="store-buttons"><a class="button button-gold play-button download-button" href="https://play.google.com/store/apps/details?id=mz.deligo.triunfal.mestre24" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.200v17.600a1 1 0 0 0 1.500.86l15-8.800a1 1 0 0 0 0-1.720l-15-8.800A1 1 0 0 0 4 3.200z" fill="#071a3a"/></svg><em><small>DISPONÍVEL NO</small><b>Google Play</b></em></a><a class="button button-outline" href="app2/?mode=login">Abrir versão Web</a></div><small class="download-note">Aplicação oficial na Google Play · Serviços verificados em Moçambique.<br /><a href="app-release.apk">Prefere o ficheiro? Descarregar o APK</a></small></div>
+        <div class="phone-stage">
+          <div class="phone"><div class="phone-top"></div><img src="assets/logo-mestre24.png" alt="Aplicação Mestre24" /><strong>Olá, encontre ajuda perto de si.</strong><span>Serviços verificados · Moçambique</span><div class="phone-search">⌕ &nbsp; Que serviço precisa?</div><div class="phone-row"><i>Todos</i><i>Electricistas</i><i>Canalizadores</i></div>
+            <div class="phone-list">
+              <div class="pc pc1" style="--k:#2f80ed;--c:#ffd47a"><span class="av"></span><span class="pl"><b>Canalizador</b><small>Disponível hoje</small></span><span class="stars" aria-hidden="true">★★★★★</span></div>
+              <div class="pc pc2" style="--k:#ef5b3f;--c:#cfe3ff"><span class="av"></span><span class="pl"><b>Eletricista</b><small>Disponível hoje</small></span><span class="stars" aria-hidden="true">★★★★★</span></div>
+              <div class="pc pc3" style="--k:#8e44ad;--c:#ffd0c2"><span class="av"></span><span class="pl"><b>Pintora</b><small>Disponível hoje</small></span><span class="stars" aria-hidden="true">★★★★★</span></div>
+            </div>
+          </div>
+          <div class="float-badge fb1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#ffbf17"/><path d="M7 12.500l3.500 3.500L17 9" fill="none" stroke="#071a3a" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg>Proposta recebida</div>
+          <div class="float-badge fb2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#071a3a"/><path d="M12 5.500c-3 0-5 2.200-5 4.900 0 3.600 5 8.100 5 8.100s5-4.500 5-8.100c0-2.700-2-4.900-5-4.900z" fill="#ffbf17"/><circle cx="12" cy="10.400" r="1.900" fill="#071a3a"/></svg>Perto de si</div>
+        </div>
+      </div></section>
 
-      <section class="trust section-shell"><div><span class="eyebrow">A NOSSA PROMESSA</span><h2>Construído para criar confiança.</h2></div><div class="trust-list"><p><strong>01</strong><span>Perfis com informação clara e portfólio. Os documentos dos profissionais são analisados antes de o perfil ficar visível.</span></p><p><strong>02</strong><span>Pedidos e propostas acompanhados.</span></p><p><strong>03</strong><span>Suporte central para clientes e profissionais.</span></p></div></section><section class="final-cta"><div class="section-shell"><span class="eyebrow">ESTÁ NA HORA</span><h2>Pronto para encontrar quem sabe fazer?</h2><p>Peça o seu primeiro serviço em minutos ou junte-se como profissional.</p><div class="hero-actions"><a class="button button-gold" href="app2/?mode=client-signup">Procurar profissional agora</a><a class="button button-outline" href="app2/?mode=professional-signup">Sou profissional — criar conta</a></div></div></section>
+      <section class="trust section-shell"><div><span class="eyebrow">A NOSSA PROMESSA</span><h2>Construído para criar confiança.</h2></div><div class="trust-list">
+        <p><strong>01</strong><span>Perfis com informação clara e portfólio. Os documentos dos profissionais são analisados antes de o perfil ficar visível.</span><svg class="trust-ic" viewBox="0 0 48 48" aria-hidden="true"><rect pathLength="1" x="6" y="9" width="36" height="30" rx="5"/><circle pathLength="1" cx="18" cy="22" r="4"/><path pathLength="1" d="M11 33c1-5 12-5 14 0"/><path pathLength="1" d="M29 20h8M29 27h6"/></svg></p>
+        <p><strong>02</strong><span>Pedidos e propostas acompanhados.</span><svg class="trust-ic" viewBox="0 0 48 48" aria-hidden="true"><circle pathLength="1" cx="12" cy="36" r="4.500"/><circle pathLength="1" cx="36" cy="12" r="4.500"/><path pathLength="1" d="M12 31.500C12 20 36 28 36 16.500"/></svg></p>
+        <p><strong>03</strong><span>Suporte central para clientes e profissionais.</span><svg class="trust-ic" viewBox="0 0 48 48" aria-hidden="true"><path pathLength="1" d="M9 28v-4a15 15 0 0 1 30 0v4"/><rect pathLength="1" x="6" y="27" width="9" height="13" rx="3.500"/><rect pathLength="1" x="33" y="27" width="9" height="13" rx="3.500"/><path pathLength="1" d="M38 40c0 4-5 5-11 5"/></svg></p>
+      </div></section>
+
+      <section class="final-cta">
+        <div class="cta-deco" aria-hidden="true"><svg class="route" viewBox="0 0 420 200"><path class="route-path" d="M10 170C70 170 90 60 170 90S290 190 410 40" fill="none" stroke="#ffbf17" stroke-opacity=".6" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 10"/></svg><span class="dot a"></span><span class="dot b"></span><span class="route-pin"><svg viewBox="0 0 34 34" width="34" height="34"><path d="M17 2c-6.600 0-12 5.200-12 11.700C5 22.600 17 32 17 32s12-9.400 12-18.300C29 7.200 23.600 2 17 2z" fill="#ffbf17"/><circle cx="17" cy="13.500" r="4.500" fill="#071a3a"/></svg></span></div>
+        <div class="section-shell"><span class="eyebrow">ESTÁ NA HORA</span><h2>Pronto para encontrar quem sabe fazer?</h2><p>Peça o seu primeiro serviço em minutos ou junte-se como profissional.</p><div class="hero-actions"><a class="button button-gold" href="app2/?mode=client-signup">Procurar profissional agora</a><a class="button button-outline" href="app2/?mode=professional-signup">Sou profissional — criar conta</a></div></div>
+      </section>
     </main>
-    <footer><div class="section-shell footer-grid"><div><a class="brand" href="index.html"><img src="assets/logo-mestre24.png" alt="Mestre24" /></a><p>Encontre quem sabe fazer.</p><a class="institutional-link" href="https://www.deligotriunfal.site" target="_blank" rel="noreferrer">Conhecer o site institucional</a></div><div><strong>Mestre24</strong><a href="#como-funciona">Como funciona</a><a href="#app">Aplicação</a><a href="#categorias">Categorias</a></div><div><strong>Legal</strong><a href="termos.html">Termos de utilização</a><a href="privacidade.html">Política de privacidade</a></div><div><strong>Contacto</strong><a href="mailto:geral@deligotriunfal.com">geral@deligotriunfal.com</a><a href="https://wa.me/258841130015" target="_blank" rel="noreferrer">WhatsApp: +258 84 113 0015</a><a href="https://www.deligotriunfal.site" target="_blank" rel="noreferrer">DeliGo Triunfal</a><a href="https://www.sarca.com" target="_blank" rel="noreferrer">SARCA</a></div></div><div class="section-shell partner-links"><p><strong>Enquanto o seu Mestre trabalha, veja também:</strong></p><div class="partner-grid"><a href="https://www.deligoeats.com" target="_blank" rel="noreferrer"><span>🍽️</span><span><b>Está com fome?</b><small>Peça uma refeição rápida na DeliGo Eats.</small></span><em>→</em></a><a href="https://www.sarca.com" target="_blank" rel="noreferrer"><span>🚗</span><span><b>Precisa de transporte?</b><small>Viaje com o SARCA e aproveite as suas vantagens.</small></span><em>→</em></a><a href="https://www.comunhao.com" target="_blank" rel="noreferrer"><span>⛪</span><span><b>Quer assistir aos cultos?</b><small>Aceda à Comunhão e acompanhe a sua igreja.</small></span><em>→</em></a></div></div><div class="section-shell copyright">© 2026 Mestre24 · DeliGo Triunfal, Lda. · Moçambique</div></footer>
+    <footer><div class="section-shell footer-grid"><div><a class="brand" href="index.html"><img src="assets/logo-mestre24.png" alt="Mestre24" /></a><p>Encontre quem sabe fazer.</p><a class="institutional-link" href="https://deligotriunfal.com" target="_blank" rel="noreferrer">Conhecer o site institucional</a></div><div><strong>Mestre24</strong><a href="#como-funciona">Como funciona</a><a href="#app">Aplicação</a><a href="#categorias">Categorias</a></div><div><strong>Legal</strong><a href="termos.html">Termos de utilização</a><a href="privacidade.html">Política de privacidade</a></div><div><strong>Contacto</strong><a href="mailto:geral@deligotriunfal.com">geral@deligotriunfal.com</a><a href="https://wa.me/258841130015" target="_blank" rel="noreferrer">WhatsApp: +258 84 113 0015</a><a href="https://deligotriunfal.com" target="_blank" rel="noreferrer">DeliGo Triunfal</a><a href="https://www.sarca.com" target="_blank" rel="noreferrer">SARCA</a></div></div><div class="section-shell partner-links"><p><strong>Enquanto o seu Mestre trabalha, veja também:</strong></p><div class="partner-grid"><a href="https://www.deligoeats.com" target="_blank" rel="noreferrer"><span>🍽️</span><span><b>Está com fome?</b><small>Peça uma refeição rápida na DeliGo Eats.</small></span><em>→</em></a><a href="https://www.sarca.com" target="_blank" rel="noreferrer"><span>🚗</span><span><b>Precisa de transporte?</b><small>Viaje com o SARCA e aproveite as suas vantagens.</small></span><em>→</em></a><a href="https://www.comunhao.com" target="_blank" rel="noreferrer"><span>⛪</span><span><b>Quer assistir aos cultos?</b><small>Aceda à Comunhão e acompanhe a sua igreja.</small></span><em>→</em></a></div></div><div class="section-shell copyright">© 2026 Mestre24 · DeliGo Triunfal, Lda. · Moçambique</div></footer>
     <script src="script.js"></script>
+    <script src="motion.js" defer></script>
   </body>
 </html>
